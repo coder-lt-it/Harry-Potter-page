@@ -69,7 +69,7 @@ ul{
     align-items: center;
     justify-content: center;
     background-repeat: no-repeat;
-    background-image: url(/img/6c6d0a5a5c98ac19575e87928ccd651cd2195989.png);
+    background-image: url(../img/6c6d0a5a5c98ac19575e87928ccd651cd2195989.png);
     background-size: 100% 100%;
     background-position: center;
 }
@@ -193,7 +193,7 @@ overflow-x: hidden;
     min-height: 740px;
     align-items: center;
     justify-content: center;
-    background-image:url(/img/Rectangle\ 10.png);
+    background-image:url(../img/Rectangle\ 10.png);
     background-repeat: no-repeat;
     background-size: 100% 100%;
     background-position: center;
